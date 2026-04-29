@@ -1,0 +1,425 @@
+# index.html (نسخة محسنة وجاهزة لـ GitHub Pages)
+
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIA601 | الخوارزميات الجينية – تحسين التوصيات</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stable SheetJS CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family:'Cairo','Segoe UI',sans-serif;
+            background:linear-gradient(145deg,#0a0f1a 0%,#0b1120 100%);
+            color:#e8edf5;
+            line-height:1.7;
+            padding:30px 20px;
+        }
+        .bg-particles {
+            position:fixed; inset:0;
+            background:radial-gradient(circle at 30% 40%, rgba(245,176,66,0.08) 0%, rgba(0,0,0,0) 70%);
+            z-index:-1;
+        }
+        .container {
+            max-width:1400px;
+            margin:auto;
+            background:rgba(15,25,45,0.65);
+            backdrop-filter:blur(12px);
+            border-radius:40px;
+            border:1px solid rgba(245,176,66,0.25);
+            box-shadow:0 30px 50px rgba(0,0,0,0.5);
+            padding:45px;
+        }
+        .hero { text-align:center; margin-bottom:40px; }
+        .hero h1 {
+            font-size:3rem;
+            font-weight:800;
+            background:linear-gradient(135deg,#f5b042 0%,#ffeaac 100%);
+            -webkit-background-clip:text;
+            color:transparent;
+        }
+        .gold-badge {
+            display:inline-flex;
+            gap:10px;
+            padding:10px 25px;
+            border-radius:50px;
+            background:rgba(245,176,66,0.12);
+            border:1px solid rgba(245,176,66,0.3);
+            margin-bottom:20px;
+        }
+        .section-card {
+            background:rgba(10,18,30,0.6);
+            border-radius:28px;
+            padding:28px;
+            margin-bottom:28px;
+            border:1px solid rgba(245,176,66,0.2);
+        }
+        .section-title {
+            font-size:1.5rem;
+            color:#f5b042;
+            border-right:4px solid #f5b042;
+            padding-right:15px;
+            margin-bottom:20px;
+        }
+        .steps-grid,.stats-row,.file-grid {
+            display:flex;
+            flex-wrap:wrap;
+            gap:15px;
+        }
+        .step-card,.stat-box,.file-item {
+            flex:1;
+            min-width:150px;
+            background:rgba(0,0,0,0.35);
+            border-radius:20px;
+            padding:18px;
+            text-align:center;
+            border:1px solid rgba(245,176,66,0.2);
+        }
+        .file-item { cursor:pointer; }
+        .file-item:hover {
+            background:rgba(245,176,66,0.12);
+            border-color:#f5b042;
+        }
+        .btn-gold {
+            background:linear-gradient(135deg,#f5b042,#d4af37);
+            color:#0a0f1a;
+            border:none;
+            padding:14px 35px;
+            border-radius:50px;
+            font-weight:bold;
+            cursor:pointer;
+            margin-top:20px;
+        }
+        .results-table {
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+        .results-table th,.results-table td {
+            padding:12px;
+            text-align:center;
+            border-bottom:1px solid rgba(255,255,255,0.08);
+        }
+        .results-table th {
+            background:rgba(245,176,66,0.2);
+            color:#f5b042;
+        }
+        .git-footer {
+            margin-top:35px;
+            padding:20px;
+            border-radius:30px;
+            background:linear-gradient(90deg,#1a2538,#0f172a);
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+        }
+        footer {
+            text-align:center;
+            margin-top:30px;
+            color:#8a9bb5;
+        }
+        @media(max-width:900px){
+            .container{padding:20px;}
+            .hero h1{font-size:2rem;}
+        }
+    </style>
+</head>
+<body>
+<div class="bg-particles"></div>
+<div class="container">
+
+    <div class="hero">
+        <div class="gold-badge">
+            <i class="fab fa-github"></i>
+            BIA601 – الخوارزميات الذكية | الفصل الدراسي S25
+            <i class="fas fa-dna"></i>
+        </div>
+        <h1>🧬 تحسين التوصيات في المتاجر الإلكترونية باستخدام الخوارزميات الجينية</h1>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">1. المقدمة</div>
+        <p>
+            مشروع ذكي يستخدم الخوارزميات الجينية لتحسين أنظمة التوصية داخل المتاجر الإلكترونية عبر تحليل التقييمات وسلوك المستخدم.
+        </p>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">2. آلية الخوارزمية</div>
+        <div class="steps-grid">
+            <div class="step-card">1. مجتمع أولي</div>
+            <div class="step-card">2. تقييم اللياقة</div>
+            <div class="step-card">3. اختيار الأفضل</div>
+            <div class="step-card">4. Crossover</div>
+            <div class="step-card">5. Mutation</div>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">3. رفع ملفات البيانات</div>
+        <div class="file-grid">
+            <div class="file-item" onclick="document.getElementById('usersFile').click()">
+                users.xlsx
+                <input type="file" id="usersFile" accept=".xlsx,.xls" hidden>
+            </div>
+            <div class="file-item" onclick="document.getElementById('productsFile').click()">
+                products.xlsx
+                <input type="file" id="productsFile" accept=".xlsx,.xls" hidden>
+            </div>
+            <div class="file-item" onclick="document.getElementById('ratingsFile').click()">
+                ratings.xlsx
+                <input type="file" id="ratingsFile" accept=".xlsx,.xls" hidden>
+            </div>
+            <div class="file-item" onclick="document.getElementById('behaviorFile').click()">
+                behavior.xlsx
+                <input type="file" id="behaviorFile" accept=".xlsx,.xls" hidden>
+            </div>
+        </div>
+        <button class="btn-gold" id="runBtn">تشغيل الخوارزمية</button>
+    </div>
+
+    <div id="statsArea" class="stats-row"></div>
+
+    <div class="section-card">
+        <div class="section-title">4. النتائج</div>
+        <p id="recommendationText">يرجى رفع الملفات الأربعة ثم تشغيل النظام.</p>
+        <div id="recommendationTable"></div>
+    </div>
+
+    <div class="git-footer">
+        <div>
+            <strong>GitHub Repository</strong><br>
+            <a href="https://github.com/USERNAME/BIA601-genetic-recommendation" target="_blank" style="color:#f5b042;">
+                افتح المشروع على GitHub
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        BIA601 | Genetic Recommendation System
+    </footer>
+</div>
+
+<script>
+let usersData = [], productsData = [], ratingsData = [], behaviorData = [];
+
+function normalizeKeys(row) {
+    const normalized = {};
+    Object.keys(row).forEach(key => {
+        normalized[key.trim().toLowerCase()] = row[key];
+    });
+    return normalized;
+}
+
+function readFile(file, callback) {
+    const reader = new FileReader();
+    reader.onload = function(e) {
+        try {
+            const data = new Uint8Array(e.target.result);
+            const workbook = XLSX.read(data, { type:'array' });
+            const sheet = workbook.Sheets[workbook.SheetNames[0]];
+            const json = XLSX.utils.sheet_to_json(sheet).map(normalizeKeys);
+            callback(json);
+        } catch(err) {
+            alert('خطأ في قراءة الملف: ' + file.name);
+        }
+    };
+    reader.readAsArrayBuffer(file);
+}
+
+function updateFileStatus() {
+    ['usersFile','productsFile','ratingsFile','behaviorFile'].forEach(id => {
+        const input = document.getElementById(id);
+        const parent = input.closest('.file-item');
+        if(input.files.length > 0){
+            parent.style.borderColor = '#f5b042';
+            parent.style.background = 'rgba(245,176,66,0.15)';
+        }
+    });
+}
+
+['usersFile','productsFile','ratingsFile','behaviorFile'].forEach(id => {
+    document.getElementById(id).addEventListener('change', updateFileStatus);
+});
+
+function calculateProductScore(productId) {
+    let totalRating = 0;
+    let ratingCount = 0;
+    let behaviorScore = 0;
+
+    ratingsData.forEach(r => {
+        if(String(r.product_id) === String(productId)) {
+            totalRating += Number(r.rating) || 0;
+            ratingCount++;
+        }
+    });
+
+    const avgRating = ratingCount ? totalRating / ratingCount : 0;
+
+    behaviorData.forEach(b => {
+        if(String(b.product_id) === String(productId)) {
+            if(Number(b.purchased) === 1) behaviorScore += 5;
+            else if(Number(b.clicked) === 1) behaviorScore += 2;
+            else if(Number(b.viewed) === 1) behaviorScore += 1;
+        }
+    });
+
+    return (avgRating * 2) + behaviorScore;
+}
+
+function runGeneticAlgorithm() {
+    let productScores = productsData.map(product => ({
+        id: product.product_id,
+        score: calculateProductScore(product.product_id)
+    }));
+
+    productScores.sort((a,b) => b.score - a.score);
+
+    if(productScores.length === 0) return [];
+
+    let population = productScores.slice(0,20).map(p => [p.id]);
+
+    for(let gen = 0; gen < 5; gen++) {
+        const fitnessScores = population.map(individual =>
+            individual.reduce((sum,pid) => {
+                const found = productScores.find(p => p.id == pid);
+                return sum + (found ? found.score : 0);
+            },0)
+        );
+
+        let ranked = population.map((ind,idx) => ({ ind, fit: fitnessScores[idx] }));
+        ranked.sort((a,b) => b.fit - a.fit);
+
+        let best = ranked.slice(0,10).map(x => x.ind);
+        let newPopulation = [...best];
+
+        while(newPopulation.length < 20 && best.length >= 2) {
+            let parent1 = best[Math.floor(Math.random() * best.length)];
+            let parent2 = best[Math.floor(Math.random() * best.length)];
+            let child = [...new Set([...parent1, ...parent2])].slice(0,5);
+            newPopulation.push(child);
+        }
+
+        const allProductIds = productsData.map(p => p.product_id);
+
+        newPopulation.forEach(individual => {
+            if(Math.random() < 0.3 && allProductIds.length > 0) {
+                const randomProduct = allProductIds[Math.floor(Math.random() * allProductIds.length)];
+                if(!individual.includes(randomProduct)) {
+                    individual.push(randomProduct);
+                    if(individual.length > 5) individual.pop();
+                }
+            }
+        });
+
+        population = newPopulation;
+    }
+
+    const finalFitness = population.map(individual =>
+        individual.reduce((sum,pid) => {
+            const found = productScores.find(p => p.id == pid);
+            return sum + (found ? found.score : 0);
+        },0)
+    );
+
+    const bestIndex = finalFitness.indexOf(Math.max(...finalFitness));
+    const bestRecommendations = population[bestIndex] || [];
+
+    return bestRecommendations.map(pid => {
+        const product = productsData.find(p => String(p.product_id) === String(pid)) || {};
+        const scoreObj = productScores.find(p => p.id == pid);
+        return {
+            ...product,
+            score: scoreObj ? scoreObj.score.toFixed(2) : '0.00'
+        };
+    });
+}
+
+document.getElementById('runBtn').addEventListener('click', () => {
+    const files = {
+        users: document.getElementById('usersFile').files[0],
+        products: document.getElementById('productsFile').files[0],
+        ratings: document.getElementById('ratingsFile').files[0],
+        behavior: document.getElementById('behaviorFile').files[0]
+    };
+
+    if(Object.values(files).some(file => !file)) {
+        alert('يرجى رفع جميع الملفات الأربعة أولاً');
+        return;
+    }
+
+    Promise.all([
+        new Promise(resolve => readFile(files.users, resolve)),
+        new Promise(resolve => readFile(files.products, resolve)),
+        new Promise(resolve => readFile(files.ratings, resolve)),
+        new Promise(resolve => readFile(files.behavior, resolve))
+    ]).then(([users,products,ratings,behavior]) => {
+
+        usersData = users;
+        productsData = products;
+        ratingsData = ratings;
+        behaviorData = behavior;
+
+        document.getElementById('statsArea').innerHTML = `
+            <div class="stat-box">${usersData.length}<br>مستخدم</div>
+            <div class="stat-box">${productsData.length}<br>منتج</div>
+            <div class="stat-box">${ratingsData.length}<br>تقييم</div>
+            <div class="stat-box">${behaviorData.length}<br>سجل سلوك</div>
+        `;
+
+        const recommendations = runGeneticAlgorithm();
+        const tableContainer = document.getElementById('recommendationTable');
+        const recommendationText = document.getElementById('recommendationText');
+
+        if(!recommendations.length) {
+            recommendationText.innerHTML = 'لم يتم العثور على توصيات.';
+            tableContainer.innerHTML = '';
+            return;
+        }
+
+        recommendationText.innerHTML = 'تم تحسين التوصيات بعد 5 أجيال بنجاح';
+
+        let html = `
+            <table class="results-table">
+                <thead>
+                    <tr>
+                        <th>المنتج</th>
+                        <th>التصنيف</th>
+                        <th>السعر</th>
+                        <th>اللياقة</th>
+                    </tr>
+                </thead>
+                <tbody>
+        `;
+
+        recommendations.forEach(product => {
+            html += `
+                <tr>
+                    <td>${product.product_id || '-'}</td>
+                    <td>${product.category || '-'}</td>
+                    <td>${product.price || '-'}</td>
+                    <td>${product.score}</td>
+                </tr>
+            `;
+        });
+
+        html += '</tbody></table>';
+        tableContainer.innerHTML = html;
+
+    }).catch(error => {
+        console.error(error);
+        alert('حدث خطأ أثناء تشغيل النظام');
+    });
+});
+</script>
+</body>
+</html>
